@@ -1,0 +1,20 @@
+{
+  "name": "txon-web-bookmark-saver",
+  "version": "1.0.0",
+  "description": "Web Bookmark Saver (CRUD) - TXON Full Stack Internship (Week 03, Task 03)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "txon",
+    "bookmarks",
+    "crud",
+    "express",
+    "neo-brutalist"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

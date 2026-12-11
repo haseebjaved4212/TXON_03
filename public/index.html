@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Bookmark Saver — TXON Internship Task 03</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <header class="top-bar" role="banner">
+    <div class="top-bar__inner">
+      <p class="top-bar__label">&#9733; TXON INTERNSHIP // WEEK 03 &bull; TASK 03 &#9733;</p>
+      <span class="top-bar__badge">LEVEL-01 FULL STACK</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Header -->
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero__heading-wrap">
+        <h1 id="page-title" class="hero__title">WEB BOOKMARK SAVER</h1>
+      </div>
+      <p class="hero__subtitle">CRUD LINK MANAGER &mdash; HTML5 &bull; CSS3 &bull; EXPRESS.JS</p>
+    </section>
+
+    <!-- Add Bookmark Form Card -->
+    <section class="form-card" aria-label="Add new bookmark">
+      <form id="bookmarkForm" class="bookmark-form" novalidate>
+        <div class="form-field">
+          <label for="titleInput" class="form-label">BOOKMARK TITLE</label>
+          <input
+            type="text"
+            id="titleInput"
+            name="title"
+            class="form-input"
+            placeholder="e.g., GitHub TXON Repository"
+            maxlength="120"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="form-field form-field--url">
+          <label for="urlInput" class="form-label">WEBSITE URL</label>
+          <input
+            type="text"
+            id="urlInput"
+            name="url"
+            class="form-input"
+            placeholder="https://github.com/txon/TXON_03"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="saveBtn" class="btn btn--save">
+            + SAVE LINK
+          </button>
+        </div>
+      </form>
+      <p id="formError" class="form-error" role="alert" hidden></p>
+    </section>
+
+    <!-- Filter Tabs Bar -->
+    <nav class="filter-bar" aria-label="Filter bookmarks">
+      <button
+        type="button"
+        class="filter-tab is-active"
+        data-filter="all"
+        aria-pressed="true"
+      >
+        ALL BOOKMARKS (<span id="countAll">0</span>)
+      </button>
+      <button
+        type="button"
+        class="filter-tab"
+        data-filter="favorites"
+        aria-pressed="false"
+      >
+        &#9733; FAVORITES (<span id="countFavorites">0</span>)
+      </button>
+      <button
+        type="button"
+        class="filter-tab"
+        data-filter="recent"
+        aria-pressed="false"
+      >
+        RECENT (<span id="countRecent">0</span>)
+      </button>
+    </nav>
+
+    <!-- Bookmark Cards Grid -->
+    <section class="bookmarks-section" aria-label="Saved bookmarks">
+      <div id="bookmarksGrid" class="bookmarks-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- Toast Notification Container -->
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "b1a7f301-9c2d-4e8a-81a0-100000000001",
+    "title": "GitHub TXON_03",
+    "url": "https://github.com/txon/TXON_03",
+    "isFavorite": true,
+    "createdAt": "2026-12-11T10:30:00.000Z"
+  },
+  {
+    "id": "b1a7f301-9c2d-4e8a-81a0-100000000002",
+    "title": "MDN Web Docs - Fetch API",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+    "isFavorite": true,
+    "createdAt": "2026-12-10T14:15:00.000Z"
+  },
+  {
+    "id": "b1a7f301-9c2d-4e8a-81a0-100000000003",
+    "title": "Stack Overflow Help",
+    "url": "https://stackoverflow.com/help",
+    "isFavorite": false,
+    "createdAt": "2026-12-09T09:45:00.000Z"
+  },
+  {
+    "id": "b1a7f301-9c2d-4e8a-81a0-100000000004",
+    "title": "Express.js Official",
+    "url": "https://expressjs.com/",
+    "isFavorite": true,
+    "createdAt": "2026-12-08T16:20:00.000Z"
+  },
+  {
+    "id": "b1a7f301-9c2d-4e8a-81a0-100000000005",
+    "title": "Dev.to Community",
+    "url": "https://dev.to/",
+    "isFavorite": false,
+    "createdAt": "2026-12-06T11:00:00.000Z"
+  },
+  {
+    "id": "b1a7f301-9c2d-4e8a-81a0-100000000006",
+    "title": "CSS-Tricks Flexbox",
+    "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+    "isFavorite": false,
+    "createdAt": "2026-12-01T08:00:00.000Z"
+  }
+]
