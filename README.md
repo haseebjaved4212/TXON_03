@@ -1,4 +1,6 @@
-# TXON_03 — Web Bookmark Saver (CRUD)
+![Web Bookmark Saver Banner](assets/banner.jpg)
+
+# TXON_03 - Web Bookmark Saver (CRUD)
 
 A full-stack **Web Bookmark Saver** built for the **TXON Full Stack Internship (Week 03, Task 03)** featuring a **Neo-Brutalist Swiss Utility** interface, RESTful Express.js backend, and lightweight JSON file persistence.
 
@@ -28,9 +30,12 @@ A full-stack **Web Bookmark Saver** built for the **TXON Full Stack Internship (
 
 ```text
 TXON_03/
+├── assets/
+│   └── banner.jpg          # Repository README banner
 ├── data/
 │   └── bookmarks.json      # Pre-seeded local JSON storage
 ├── public/
+│   ├── favicon.jpg         # App favicon
 │   ├── index.html          # Semantic HTML5 layout
 │   ├── style.css           # Neo-Brutalist Swiss Utility design system
 │   └── app.js              # Frontend state, filtering & Fetch API calls
